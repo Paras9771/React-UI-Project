@@ -35,7 +35,7 @@ project/
 Follow these steps to run the project locally:
 
 ### 1️⃣ Clone the repository
-Live Demo = git clone https://github.com/Paras9771/React-UI-Project.git
+git clone https://github.com/Paras9771/React-UI-Project.git
 
 ### 2️⃣ Navigate into the project folder
 cd React-UI-Project
@@ -55,6 +55,10 @@ Vite
 JavaScript (ES6+)
 CSS / Tailwind / Custom Styling
 HTML5
+
+## 🔴 Live Demo
+
+[👉 Click here to view Live Demo](https://paras9771.github.io/React-UI-Project/)
 
 ## Author
 
